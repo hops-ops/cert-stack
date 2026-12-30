@@ -12,6 +12,7 @@ on:
       - "functions/**"
       - "tests/**"
       - "upbound.yaml"
+      - "renovate.json"
 
 permissions:
   packages: write
